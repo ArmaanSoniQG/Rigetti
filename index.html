@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Armaan Soni - Building Quantum Shit That Actually Works</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
+        body { font-family: 'Inter', sans-serif; }
+        .gradient-text {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-900">
+    <!-- Nav -->
+    <nav class="bg-white shadow-sm sticky top-0 z-50">
+        <div class="max-w-5xl mx-auto px-6 py-4 flex items-center justify-between">
+            <div class="font-bold text-xl">Armaan Soni</div>
+            <div class="flex items-center gap-6 text-sm">
+                <a href="#projects" class="hover:text-purple-600 transition">Projects</a>
+                <a href="#journey" class="hover:text-purple-600 transition">Journey</a>
+                <a href="https://github.com/ArmaanSoniQG" target="_blank" class="hover:text-purple-600 transition">GitHub</a>
+                <a href="mailto:armaansoni@gmail.com" class="bg-purple-600 text-white px-4 py-2 rounded-lg hover:bg-purple-700 transition">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="max-w-5xl mx-auto px-6 py-20">
+        <div class="max-w-3xl">
+            <h1 class="text-5xl md:text-6xl font-black leading-tight mb-6">
+                I build quantum applications that solve real problems, not research papers.
+            </h1>
+            <p class="text-xl text-gray-700 leading-relaxed mb-8">
+                Most people talk about quantum computing like it's 20 years away. I'm using D-Wave quantum annealers and post-quantum cryptography <strong>today</strong> to build infrastructure that companies will need tomorrow. No hype. Just execution.
+            </p>
+            <p class="text-lg text-gray-600 leading-relaxed mb-8">
+                Currently building <span class="font-semibold text-purple-600">QuantaSeal</span> (post-quantum wallet security for blockchains) and exploring quantum route optimization for supply chains. Chemical & Biological Engineering background. Self-taught everything else.
+            </p>
+            <div class="flex gap-4">
+                <a href="https://github.com/ArmaanSoniQG" target="_blank" class="bg-gray-900 text-white px-6 py-3 rounded-lg hover:bg-gray-800 transition font-semibold">
+                    View GitHub →
+                </a>
+                <a href="https://www.linkedin.com/in/armaan-soni-871b531b6/" target="_blank" class="border-2 border-gray-900 text-gray-900 px-6 py-3 rounded-lg hover:bg-gray-900 hover:text-white transition font-semibold">
+                    Get in Touch
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Current Focus -->
+    <section class="bg-white py-16">
+        <div class="max-w-5xl mx-auto px-6">
+            <h2 class="text-3xl font-bold mb-8">What I'm Building Right Now</h2>
+            
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- QuantaSeal -->
+                <div class="border-2 border-purple-200 rounded-2xl p-8 bg-purple-50">
+                    <div class="text-purple-600 text-4xl mb-4">🔐</div>
+                    <h3 class="text-2xl font-bold mb-3">QuantaSeal</h3>
+                    <p class="text-gray-700 mb-4 leading-relaxed">
+                        Post-quantum wallet security layer for blockchains. Built the entire stack solo - Dilithium-5 signatures, zkVM verification (RISC Zero), dual-key architecture, deployed on Sepolia. When quantum computers break ECDSA, every wallet will need this. I'm just early.
+                    </p>
+                    <div class="flex flex-wrap gap-2 mb-4">
+                        <span class="bg-purple-200 text-purple-800 px-3 py-1 rounded-full text-sm font-medium">Dilithium-5</span>
+                        <span class="bg-purple-200 text-purple-800 px-3 py-1 rounded-full text-sm font-medium">RISC Zero</span>
+                        <span class="bg-purple-200 text-purple-800 px-3 py-1 rounded-full text-sm font-medium">zkVM</span>
+                        <span class="bg-purple-200 text-purple-800 px-3 py-1 rounded-full text-sm font-medium">Solidity</span>
+                    </div>
+                    <a href="https://github.com/ArmaanSoniQG/legacy-wallet" target="_blank" class="text-purple-600 font-semibold hover:underline">
+                        View on GitHub →
+                    </a>
+                </div>
+
+                <!-- Quantum Logistics -->
+                <div class="border-2 border-blue-200 rounded-2xl p-8 bg-blue-50">
+                    <div class="text-blue-600 text-4xl mb-4">🚚</div>
+                    <h3 class="text-2xl font-bold mb-3">Quantum Route Optimization</h3>
+                    <p class="text-gray-700 mb-4 leading-relaxed">
+                        Using D-Wave quantum annealers to solve supply chain routing problems that classical algorithms can't handle efficiently. Ford Otosan cut scheduling time by 83% with quantum. We're building this for freight brokers and 3PLs. QUBO formulations, real-time optimization, API-first.
+                    </p>
+                    <div class="flex flex-wrap gap-2 mb-4">
+                        <span class="bg-blue-200 text-blue-800 px-3 py-1 rounded-full text-sm font-medium">D-Wave</span>
+                        <span class="bg-blue-200 text-blue-800 px-3 py-1 rounded-full text-sm font-medium">QUBO</span>
+                        <span class="bg-blue-200 text-blue-800 px-3 py-1 rounded-full text-sm font-medium">Supply Chain</span>
+                        <span class="bg-blue-200 text-blue-800 px-3 py-1 rounded-full text-sm font-medium">Optimization</span>
+                    </div>
+                    <a href="#" class="text-blue-600 font-semibold">
+                        Beta launching soon
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="max-w-5xl mx-auto px-6 py-16">
+        <h2 class="text-3xl font-bold mb-8">Projects I've Shipped</h2>
+        
+        <div class="space-y-6">
+            <!-- Legacy Wallet -->
+            <div class="bg-white border rounded-2xl p-8 hover:shadow-lg transition-shadow">
+                <div class="flex items-start justify-between gap-4 mb-4">
+                    <div>
+                        <h3 class="text-2xl font-bold mb-2">Legacy Wallet - PQC Demo</h3>
+                        <p class="text-gray-600">The technical foundation for QuantaSeal. Proving post-quantum crypto works in production.</p>
+                    </div>
+                    <a href="https://github.com/ArmaanSoniQG/legacy-wallet" target="_blank" class="text-gray-400 hover:text-gray-900">
+                        <svg class="w-8 h-8" fill="currentColor" viewBox="0 0 24 24"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+                    </a>
+                </div>
+                <div class="mb-4">
+                    <p class="text-gray-700 mb-3 leading-relaxed">
+                        Built a baseline ECDSA wallet, then added a parallel post-quantum path using Dilithium-5. Implemented full test suite: keygen → sign → verify, tampering detection, edge cases (0-byte, 4MB payloads), key persistence. Created a quantum-risk scanner that dropped security score from 30/100 to 0/100 in 6 days.
+                    </p>
+                    <p class="text-gray-700 leading-relaxed">
+                        The hard part wasn't implementing NIST algorithms. It was making them fast enough to matter in production. Crypto infrastructure demands sub-second verification. I optimized proof generation, tested failure modes, and built CI tooling to catch quantum-weak code in every PR.
+                    </p>
+                </div>
+                <div class="flex flex-wrap gap-2">
+                    <span class="bg-gray-100 text-gray-700 px-3 py-1 rounded-full text-sm">Dilithium-5</span>
+                    <span class="bg-gray-100 text-gray-700 px-3 py-1 rounded-full text-sm">RISC Zero</span>
+                    <span class="bg-gray-100 text-gray-700 px-3 py-1 rounded-full text-sm">zkVM</span>
+                    <span class="bg-gray-100 text-gray-700 px-3 py-1 rounded-full text-sm">ECDSA</span>
+                    <span class="bg-gray-100 text-gray-700 px-3 py-1 rounded-full text-sm">Node.js</span>
+                    <span class="bg-gray-100 text-gray-700 px-3 py-1 rounded-full text-sm">React</span>
+                </div>
+            </div>
+
+            <!-- GANs -->
+            <div class="bg-white border rounded-2xl p-8 hover:shadow-lg transition-shadow">
+                <div class="flex items-start justify-between gap-4 mb-4">
+                    <div>
+                        <h3 class="text-2xl font-bold mb-2">Generative Adversarial Networks</h3>
+                        <p class="text-gray-600">Building ML intuition before diving into quantum computing.</p>
+                    </div>
+                    <a href="https://github.com/ArmaanSoniQG/Generative-Adversarial-Networks" target="_blank" class="text-gray-400 hover:text-gray-900">
+                        <svg class="w-8 h-8" fill="currentColor" viewBox="0 0 24 24"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+                    </a>
+                </div>
+                <p class="text-gray-700 mb-4 leading-relaxed">
+                    Experimented with Vanilla GAN, DCGAN, WGAN, and controllable generation. Not trying to publish papers - just building intuition for how adversarial systems work, which translates directly to understanding quantum state preparation and noise in NISQ systems.
+                </p>
+                <div class="flex flex-wrap gap-2">
+                    <span class="bg-gray-100 text-gray-700 px-3 py-1 rounded-full text-sm">PyTorch</span>
+                    <span class="bg-gray-100 text-gray-700 px-3 py-1 rounded-full text-sm">GAN</span>
+                    <span class="bg-gray-100 text-gray-700 px-3 py-1 rounded-full text-sm">ML</span>
+                </div>
+            </div>
+
+            <!-- Quantum Chemistry -->
+            <div class="bg-white border rounded-2xl p-8 hover:shadow-lg transition-shadow">
+                <div class="flex items-start justify-between gap-4 mb-4">
+                    <div>
+                        <h3 class="text-2xl font-bold mb-2">Quantum Chemistry (QAGC Challenge)</h3>
+                        <p class="text-gray-600">Contributing to real quantum chemistry research.</p>
+                    </div>
+                    <a href="https://github.com/ArmaanSoniQG/Quantum-Chemistry" target="_blank" class="text-gray-400 hover:text-gray-900">
+                        <svg class="w-8 h-8" fill="currentColor" viewBox="0 0 24 24"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+                    </a>
+                </div>
+                <p class="text-gray-700 mb-4 leading-relaxed">
+                    Code contributions for a quantum chemistry challenge. Chemical & Biological Engineering degree finally coming in handy. Connecting my formal background to quantum applications.
+                </p>
+                <div class="flex flex-wrap gap-2">
+                    <span class="bg-gray-100 text-gray-700 px-3 py-1 rounded-full text-sm">Quantum Computing</span>
+                    <span class="bg-gray-100 text-gray-700 px-3 py-1 rounded-full text-sm">Chemistry</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Journey -->
+    <section id="journey" class="bg-white py-16">
+        <div class="max-w-5xl mx-auto px-6">
+            <h2 class="text-3xl font-bold mb-8">How I Got Here</h2>
+            
+            <div class="space-y-8">
+                <div class="border-l-4 border-purple-600 pl-6">
+                    <div class="text-sm font-bold text-purple-600 uppercase tracking-wide mb-2">2025 - Present</div>
+                    <h3 class="text-xl font-bold mb-3">Building in Public</h3>
+                    <p class="text-gray-700 leading-relaxed mb-3">
+                        Went to San Francisco expecting to raise funding for QuantaSeal. Got caught up in the AI wave like everyone else. Realized post-quantum crypto is 5-10 years early for mass adoption. Instead of giving up, I'm building it anyway while exploring quantum annealing for supply chain optimization on the side.
+                    </p>
+                    <p class="text-gray-700 leading-relaxed">
+                        Current plan: 1 hour/day on QuantaSeal customer outreach, 1 hour/day on D-Wave logistics project with a co-founder, 1 hour/day learning quantum fundamentals, 1 hour/day job hunting. Not waiting for permission. Just shipping.
+                    </p>
+                </div>
+
+                <div class="border-l-4 border-blue-600 pl-6">
+                    <div class="text-sm font-bold text-blue-600 uppercase tracking-wide mb-2">2024</div>
+                    <h3 class="text-xl font-bold mb-3">The QuantaSeal Origin Story</h3>
+                    <p class="text-gray-700 leading-relaxed mb-3">
+                        Started building QuantaSeal because I wanted practical experience with post-quantum cryptography, not just theory. NIST had just standardized Dilithium and Falcon. Everyone was talking about the quantum threat to blockchains. No one was actually building the solution.
+                    </p>
+                    <p class="text-gray-700 leading-relaxed">
+                        Built the entire stack solo: dual-signature architecture (Dilithium-5 + ECDSA), zkVM verification with RISC Zero, deployed on Sepolia testnet. Learned Node.js, React, Solidity, and zkVM development by necessity. The hard part wasn't the algorithms - it was making them fast enough for production. Went from 30 minutes to 5 minutes for proof generation. Still not good enough. Still iterating.
+                    </p>
+                </div>
+
+                <div class="border-l-4 border-gray-600 pl-6">
+                    <div class="text-sm font-bold text-gray-600 uppercase tracking-wide mb-2">Before That</div>
+                    <h3 class="text-xl font-bold mb-3">The Foundation</h3>
+                    <p class="text-gray-700 leading-relaxed mb-3">
+                        Chemical & Biological Engineering degree. Worked in labs. Realized I didn't want to spend my career optimizing industrial processes. Got obsessed with quantum computing after reading about Shor's algorithm. Taught myself linear algebra, quantum mechanics, and programming because no one teaches "how to build quantum applications" in school.
+                    </p>
+                    <p class="text-gray-700 leading-relaxed">
+                        Explored GANs to understand adversarial systems. Contributed to quantum chemistry challenges. Built a bunch of stuff that didn't work. QuantaSeal is the first thing that might actually matter.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tech Stack -->
+    <section class="max-w-5xl mx-auto px-6 py-16">
+        <h2 class="text-3xl font-bold mb-8">What I Work With</h2>
+        
+        <div class="grid md:grid-cols-3 gap-8">
+            <div>
+                <h3 class="text-lg font-bold mb-4 text-purple-600">Quantum</h3>
+                <ul class="space-y-2 text-gray-700">
+                    <li>• Post-Quantum Crypto (Dilithium-5, Falcon)</li>
+                    <li>• D-Wave Quantum Annealers</li>
+                    <li>• QUBO Formulations</li>
+                    <li>• zkVM (RISC Zero, Bonsai SDK)</li>
+                    <li>• Quantum Chemistry</li>
+                </ul>
+            </div>
+            
+            <div>
+                <h3 class="text-lg font-bold mb-4 text-blue-600">Blockchain/Web3</h3>
+                <ul class="space-y-2 text-gray-700">
+                    <li>• Solidity & Foundry</li>
+                    <li>• Ethereum / EVM (Sepolia)</li>
+                    <li>• Wallet Architecture</li>
+                    <li>• Smart Contracts</li>
+                    <li>• Layer 2 Scaling</li>
+                </ul>
+            </div>
+            
+            <div>
+                <h3 class="text-lg font-bold mb-4 text-gray-600">Full Stack</h3>
+                <ul class="space-y-2 text-gray-700">
+                    <li>• Node.js + Express</li>
+                    <li>• React + Vite + Tailwind</li>
+                    <li>• Python (PyTorch, NumPy)</li>
+                    <li>• AWS (Ubuntu, EC2)</li>
+                    <li>• Git/GitHub</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why You Should Care -->
+    <section class="bg-gradient-to-br from-purple-50 to-blue-50 py-16">
+        <div class="max-w-4xl mx-auto px-6 text-center">
+            <h2 class="text-3xl font-bold mb-6">Why This Matters</h2>
+            <p class="text-xl text-gray-700 leading-relaxed mb-8">
+                Most people in quantum are either (1) academics publishing papers no one reads, or (2) enterprise consultants selling vaporware. I'm building actual products that solve real problems using quantum technology that exists today. No bullshit. No hype. Just code.
+            </p>
+            <p class="text-lg text-gray-600 leading-relaxed mb-8">
+                Post-quantum cryptography is inevitable. Blockchain wallets will need it. Supply chains could benefit from quantum optimization if the ROI is there. I'm betting 5-10 years of my life on this being the next wave. Even if I'm early, I'm positioning myself to win when the market catches up.
+            </p>
+            <div class="flex gap-4 justify-center">
+                <a href="https://www.linkedin.com/in/armaan-soni-871b531b6/" target="_blank" class="bg-purple-600 text-white px-8 py-4 rounded-xl hover:bg-purple-700 transition font-semibold text-lg">
+                    Let's Build Something
+                </a>
+                <a href="https://github.com/ArmaanSoniQG" target="_blank" class="border-2 border-purple-600 text-purple-600 px-8 py-4 rounded-xl hover:bg-purple-600 hover:text-white transition font-semibold text-lg">
+                    View My Work
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-300 py-12">
+        <div class="max-w-5xl mx-auto px-6 text-center">
+            <div class="flex justify-center gap-8 mb-6">
+                <a href="https://github.com/ArmaanSoniQG" target="_blank" class="hover:text-white transition">GitHub</a>
+                <a href="mailto:armaansoni@gmail.com" class="hover:text-white transition">Email</a>
+                <a href="https://quantaseal.it.com" target="_blank" class="hover:text-white transition">QuantaSeal</a>
+            </div>
+            <p class="text-sm text-gray-500">© 2025 Armaan Soni. Building quantum applications that actually work.</p>
+        </div>
+    </footer>
+</body>
+</html>
